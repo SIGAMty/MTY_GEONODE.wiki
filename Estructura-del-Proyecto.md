@@ -1,4 +1,4 @@
-Primero debemos entender la estructura del proyecto.
+
 El proyecto se compone de los siguientes directorios:
 
 ```
