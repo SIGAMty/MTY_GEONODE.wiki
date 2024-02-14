@@ -1,5 +1,6 @@
 Para hacer override de los témplates es necesario hacerlo en el directorio de 
 
+```
 MTY_GEONODE
 |
 |--- src
@@ -8,3 +9,4 @@ MTY_GEONODE
 |    |--- mty_geonode
 |    |    |
 |    |    |--- templates: Estas son las plantillas para hacer override de las plantillas de Geonode
+```
