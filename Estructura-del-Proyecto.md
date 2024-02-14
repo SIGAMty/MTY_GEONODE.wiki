@@ -1,10 +1,3 @@
-
-Un projecto de Geonode es un envoltorio para crear contenedores de Docker personalizados.
-
-La idea de este projecto es evitar crear forks de la plataforma de Geonode y agregar todas las modificaciones encima de esta base.
-
-## Estructura del proyecto
-
 Primero debemos entender la estructura del proyecto.
 El proyecto se compone de los siguientes directorios:
 
