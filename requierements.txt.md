@@ -8,6 +8,16 @@ Es decir, son las dependencias del proyecto. Como base se tienen tres:
 
 ```
 
+ -e git+https://github.com/GeoNode/geonode-mapstore-client.git@master#egg=django_geonode_mapstore_client
+ -e git+https://github.com/GeoNode/geonode-importer.git@master#egg=geonode-importer
+ -e git+https://github.com/GeoNode/geonode.git@master#egg=GeoNode
+
+```
+
+Es posible utilizar otras bases e incluso especificar una rama, por ejemplo: 
+
+```
+
  -e git+https://github.com/gobiernodigitalmonterrey/geonode-mapstore-client.git@master#egg=django_geonode_mapstore_client
  -e git+https://github.com/gobiernodigitalmonterrey/geonode-importer.git@master#egg=geonode-importer
  -e git+https://github.com/gobiernodigitalmonterrey/geonode.git@master#egg=GeoNode
